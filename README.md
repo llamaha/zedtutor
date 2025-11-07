@@ -1,102 +1,68 @@
-# Welcome to Zedtutor! 🎓
+# Zedtutor - Learn Zed IDE Interactively! 🎓
 
-> **Note**: This project is currently under active development. It was initially scaffolded with Claude AI and each lesson is being carefully reviewed and tested. Check the commit history to track the verification progress.
+An interactive tutorial inspired by `vimtutor` and `helixtutor`. Learn Zed IDE by doing, in just 2-3 hours.
 
-An interactive tutorial to learn the Zed IDE by doing. Open this project in Zed and work through the lessons to master Zed's powerful features.
-
-## 🚀 Getting Started
+## 🚀 Quick Start
 
 1. **Open this project in Zed**
-   - Use `File > Open` or drag the `zedtutor` folder into Zed
-   
-2. **Start with Lesson 1**
-   - Navigate to `lessons/01_basics/01_welcome.md` in the file tree
-   - Follow the instructions in each lesson file
+   ```bash
+   zed path/to/zedtutor
+   ```
 
-3. **Work through exercises**
-   - Each lesson has practice files in the `exercises/` folder
-   - Edit these files as instructed to learn by doing
+2. **Open the tutorial file**
+   ```bash
+   zed zedtutor
+   ```
+   Or navigate to the `zedtutor` file in the project root
 
-## 📚 Course Structure
+3. **Follow along in the tutorial**
+   - Read each section carefully
+   - Try every exercise hands-on
+   - Complete in 2-3 hours
 
-### Module 1: Getting Started
-- **Lesson 1**: Welcome & Command Palette Basics
-- **Lesson 2**: Understanding Zed's Interface
-- **Lesson 3**: Opening and Managing Files
+## 📚 What You'll Learn
 
-### Module 2: Basic Editing
-- **Lesson 4**: Text Navigation
-- **Lesson 5**: Basic Text Editing
-- **Lesson 6**: Multi-cursor Editing
-- **Lesson 7**: Find and Replace
-
-### Module 3: Advanced Navigation
-- **Lesson 8**: Symbol Navigation
-- **Lesson 9**: File and Project Search
-- **Lesson 10**: Using the Outline Panel
-
-### Module 4: Code Intelligence
-- **Lesson 11**: Language Server Features
-- **Lesson 12**: Code Actions and Refactoring
-- **Lesson 13**: Diagnostics and Problems
-- **Lesson 14**: Code Completion
-
-### Module 5: Git Integration
-- **Lesson 15**: Git Basics in Zed
-- **Lesson 16**: Making Changes
-- **Lesson 17**: Git Navigation
-
-### Module 6: Productivity Features
-- **Lesson 18**: Tasks and Terminal
-- **Lesson 19**: Debugging (Coming Soon)
-- **Lesson 20**: Extensions
-- **Lesson 21**: Collaboration
-
-### Module 7: Customization
-- **Lesson 22**: Settings and Preferences
-- **Lesson 23**: Themes and Appearance
-- **Lesson 24**: Key Bindings
-
-### Module 8: Advanced Features
-- **Lesson 25**: AI Features
-- **Lesson 26**: Remote Development (Coming Soon)
-- **Lesson 27**: Vim Mode (Optional)
+- **Command Palette mastery** - Your gateway to all Zed features
+- **Text navigation** - Move through code efficiently
+- **Basic editing** - Insert, delete, and transform text
+- **Multi-cursor editing** - Edit multiple places simultaneously  
+- **Find & replace** - Search and modify text
+- **Code intelligence** - Navigate definitions and symbols
+- **Git integration** - Built-in version control
+- **Productivity features** - Terminal, file tree, and tasks
+- **Customization** - Themes, settings, and personalization
 
 ## 🎯 Learning Approach
 
-This tutorial focuses on using the **Command Palette** for all actions to ensure compatibility across macOS, Linux, and Windows.
-
-**A note on keyboard shortcuts**: Throughout this course, we intentionally place minimal emphasis on specific hotkeys since they vary between operating systems and editor modes (standard, Vim, Helix). Instead, as you use the Command Palette, you'll naturally discover the keyboard shortcuts displayed next to each action. This approach helps you learn the shortcuts that are relevant to your specific setup and preferences. 
-
-### Tips for Success:
-- 📖 Read each lesson carefully
-- 💻 Complete all exercises
-- 🔄 Practice commands multiple times
-- 🎨 Experiment with features
-- 📝 Take notes on what you learn
+This tutorial uses the **Command Palette** for all actions, ensuring compatibility across all platforms and input modes. No complex keyboard shortcuts to memorize - just learn by doing!
 
 ## 🛠️ Requirements
 
 - Zed IDE (latest version)
-- Basic familiarity with text editors
-- Curiosity and willingness to learn!
+- This tutorial file (`zedtutor`)
+- 2-3 hours of focused practice time
 
-## 🎉 Completion
+## 📖 Tutorial Structure
 
-When you finish all lessons, you'll be proficient in:
-- Navigating Zed efficiently
-- Using advanced editing features
-- Leveraging code intelligence
-- Customizing your environment
-- Collaborating with others
-- And much more!
+This interactive tutorial contains 9 comprehensive lessons:
+1. **Getting Started** - Command Palette and interface basics
+2. **Text Navigation** - Moving efficiently through text
+3. **Basic Editing** - Insert, delete, and transform operations
+4. **Multi-cursor Magic** - Simultaneous editing at multiple locations
+5. **Find and Replace** - Search and modification patterns
+6. **Code Intelligence** - Symbol navigation and definitions
+7. **Git Integration** - Built-in version control features
+8. **Productivity Features** - Terminal, file tree, and tasks
+9. **Customization** - Themes, settings, and personalization
 
-## 🤝 Contributing
+## 🎉 Why This Format?
 
-Found an issue or have a suggestion? Feel free to contribute to make Zedtutor even better!
-
-If you discover any errors or inaccuracies in the lessons, we'd love your help! Please consider opening a pull request with the fix – even small corrections are greatly appreciated and help make this tutorial better for everyone.
+Inspired by the success of `vimtutor` and `helixtutor`, this single-file approach:
+- **Self-contained** - Everything you need in one file
+- **Interactive** - Practice directly in the tutorial
+- **Proven format** - Based on decades of successful editor tutorials
+- **Efficient** - Complete in one focused session
 
 ---
 
-Ready to begin? Open `lessons/01_basics/01_welcome.md` and let's start your Zed journey! 🚀
+**Ready to begin?** Open the `zedtutor` file and start your Zed journey! 🚀

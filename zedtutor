@@ -1,0 +1,615 @@
+===============================================================================
+=                          Welcome to Zedtutor!                              =
+===============================================================================
+
+Welcome to the Zed IDE interactive tutorial! This tutorial will teach you
+the essential features of Zed through hands-on practice. You'll learn by
+doing, just like vimtutor and helixtutor.
+
+This tutorial takes approximately 2-3 hours to complete. Each lesson builds
+on the previous one, so follow them in order.
+
+🎯 LEARNING APPROACH:
+Throughout this tutorial, we use the Command Palette for all actions to
+ensure compatibility across macOS, Linux, and Windows. Press Ctrl+Shift+P
+(or Cmd+Shift+P on Mac) to open it. As you use commands, you'll see their
+keyboard shortcuts - learn the ones that work for your setup.
+
+📚 INSTRUCTIONS:
+- Read each section carefully
+- Try every exercise - they're designed to build muscle memory
+- Type exactly what's shown
+- Use ESC to cancel any command
+- Take notes in the provided spaces
+
+Ready? Let's begin!
+
+Press Enter to continue...
+
+===============================================================================
+=                         Lesson 1: Getting Started                          =
+===============================================================================
+
+🎯 OBJECTIVES:
+- Master the Command Palette
+- Navigate the interface
+- Open and manage files
+
+📚 FUNDAMENTALS:
+Zed's Command Palette is your gateway to everything. Think of it as a
+universal search for all actions, files, and features.
+
+🏃 EXERCISE 1.1: Command Palette Basics
+1. Press Ctrl+Shift+P (Cmd+Shift+P on Mac)
+2. Type "toggle" and notice the fuzzy matching
+3. Find "terminal panel: toggle" and press Enter
+4. Open Command Palette again
+5. Type "theme" and select "theme selector: toggle"
+6. Browse themes with arrow keys, press ESC to cancel
+
+Try it now! Open Command Palette and type different keywords...
+
+_______________________________________________________________________________
+[Practice space - try typing "file", "git", "format", "search"]
+
+
+
+_______________________________________________________________________________
+
+💡 PRO TIP: The Command Palette learns your habits. Frequently used commands
+appear higher in the list.
+
+🏃 EXERCISE 1.2: File Navigation
+1. Command Palette → "file finder: toggle" (or use Ctrl+P / Cmd+P)
+2. Type "read" to find README.md
+3. Open it by pressing Enter
+4. Command Palette → "go to line: toggle"
+5. Type "50" to jump to line 50
+6. Try typing "welcome" to search within the file
+
+Practice opening different files in this project...
+
+_______________________________________________________________________________
+[Try opening: README.md, LICENSE, any file in exercises/]
+
+
+
+_______________________________________________________________________________
+
+🏃 EXERCISE 1.3: Tab Management
+1. Open several files using file finder
+2. Command Palette → "pane: activate next item"
+3. Command Palette → "pane: activate previous item" 
+4. Command Palette → "pane: close active item"
+5. Try Command Palette → "pane: close all items"
+6. Reopen files and experiment
+
+✅ LESSON 1 COMPLETE!
+You've mastered the Command Palette and basic navigation.
+
+===============================================================================
+=                      Lesson 2: Text Navigation                             =
+===============================================================================
+
+🎯 OBJECTIVES:
+- Move efficiently through text
+- Jump to specific locations
+- Navigate by word and line
+
+📚 FUNDAMENTALS:
+Efficient text navigation is crucial for productivity. Zed provides multiple
+ways to move around your code quickly.
+
+🏃 EXERCISE 2.1: Basic Movement
+Open this practice text below and try these movements:
+
+    function calculateTotal(items) {
+        let total = 0;
+        for (let item of items) {
+            total += item.price * item.quantity;
+        }
+        return total;
+    }
+
+1. Click at the start of "function"
+2. Command Palette → "editor: move to end of line"
+3. Command Palette → "editor: move to beginning of line" 
+4. Command Palette → "editor: move to end"
+5. Command Palette → "editor: move to beginning"
+
+_______________________________________________________________________________
+[Practice moving around the code above]
+
+
+
+_______________________________________________________________________________
+
+🏃 EXERCISE 2.2: Word Navigation
+1. Position cursor at start of "calculateTotal"
+2. Command Palette → "editor: move to next word end"
+3. Command Palette → "editor: move to previous word start"
+4. Try moving by word through the entire function
+
+🏃 EXERCISE 2.3: Go to Line
+1. Command Palette → "go to line: toggle"
+2. Type "4" to jump to line 4
+3. Try jumping to different lines in this file
+
+💡 PRO TIP: Line numbers are shown in the gutter. You can click on any line
+number to jump there instantly.
+
+✅ LESSON 2 COMPLETE!
+You can now navigate text efficiently.
+
+===============================================================================
+=                        Lesson 3: Basic Editing                             =
+===============================================================================
+
+🎯 OBJECTIVES:
+- Insert, delete, and modify text
+- Use clipboard operations
+- Transform text case
+
+📚 FUNDAMENTALS:
+Zed provides powerful editing commands that go beyond basic typing.
+
+🏃 EXERCISE 3.1: Text Insertion and Deletion
+Use this practice area:
+
+    Hello World
+    This is a test line
+    Another line here
+
+1. Click after "Hello" and add " Beautiful"
+2. Select "test" in the second line
+3. Command Palette → "editor: delete line"
+4. Command Palette → "editor: newline above"
+5. Type "New line inserted"
+
+_______________________________________________________________________________
+[Practice editing the text above]
+
+
+
+_______________________________________________________________________________
+
+🏃 EXERCISE 3.2: Clipboard Operations
+1. Select the word "Beautiful" (double-click it)
+2. Command Palette → "editor: copy"
+3. Position cursor at end of last line
+4. Command Palette → "editor: paste"
+5. Try Command Palette → "editor: cut" with selected text
+
+🏃 EXERCISE 3.3: Text Transformation
+1. Type "this is lowercase text"
+2. Select it all
+3. Command Palette → "editor: convert to upper case"
+4. Command Palette → "editor: convert to title case"
+5. Command Palette → "editor: convert to lower case"
+
+Try transforming this text:
+    make this UPPERCASE then lowercase then Title Case
+
+_______________________________________________________________________________
+[Practice text transformations here]
+
+
+
+_______________________________________________________________________________
+
+✅ LESSON 3 COMPLETE!
+You've mastered basic text editing operations.
+
+===============================================================================
+=                       Lesson 4: Multi-cursor Magic                         =
+===============================================================================
+
+🎯 OBJECTIVES:
+- Create multiple cursors
+- Edit multiple locations simultaneously
+- Use multi-cursor for efficiency
+
+📚 FUNDAMENTALS:
+Multi-cursor editing lets you make the same change in multiple places at once.
+This is one of Zed's most powerful features.
+
+🏃 EXERCISE 4.1: Creating Multiple Cursors
+Practice with this list:
+
+    apple
+    banana
+    cherry
+    date
+    elderberry
+
+1. Click before "apple"
+2. Command Palette → "Add Cursor Below" (repeat 4 times)
+3. Type "- " to add dashes to each line
+4. Press ESC to return to single cursor
+
+_______________________________________________________________________________
+[Practice with the fruit list above]
+
+
+
+_______________________________________________________________________________
+
+🏃 EXERCISE 4.2: Select All Occurrences
+Practice with this code:
+
+    function processUser(user) {
+        if (user.active) {
+            user.lastSeen = new Date();
+            return user;
+        }
+        return null;
+    }
+
+1. Double-click on the word "user" to select it
+2. Command Palette → "Select All Occurrences"
+3. Type "person" to replace all instances
+4. Press ESC to clear selection
+
+_______________________________________________________________________________
+[Practice with the code above]
+
+
+
+_______________________________________________________________________________
+
+🏃 EXERCISE 4.3: Add Selection to Next Match
+1. Select "user" in the code above
+2. Command Palette → "Select Next Occurrence"
+3. Keep using it to select specific instances
+4. Edit the selected instances
+
+💡 PRO TIP: Multi-cursor is perfect for renaming variables, adding prefixes/
+suffixes, and making repetitive edits.
+
+✅ LESSON 4 COMPLETE!
+Multi-cursor editing is now in your toolkit!
+
+===============================================================================
+=                         Lesson 5: Find and Replace                         =
+===============================================================================
+
+🎯 OBJECTIVES:
+- Search through files and projects
+- Replace text efficiently
+- Use search patterns
+
+📚 FUNDAMENTALS:
+Searching and replacing text is essential for editing and refactoring.
+
+🏃 EXERCISE 5.1: Basic Search
+Practice in this text:
+
+    The quick brown fox jumps over the lazy dog.
+    The fox is quick and the dog is lazy.
+    Quick foxes and lazy dogs are common in examples.
+
+1. Command Palette → "buffer search: deploy" 
+2. Type "fox" and see all matches highlighted
+3. Use Enter to jump to next match
+4. Try searching for "the" (case insensitive)
+5. Press ESC to close search
+
+_______________________________________________________________________________
+[Practice searching in the text above]
+
+
+
+_______________________________________________________________________________
+
+🏃 EXERCISE 5.2: Find and Replace
+1. Command Palette → "buffer search: deploy"
+2. Type "fox" in the search box
+3. Press Tab to move to replace field
+4. Type "cat" in the replace field  
+5. Click "Replace All" or use appropriate button
+6. Try replacing "lazy" with "sleepy"
+
+🏃 EXERCISE 5.3: Project-wide Search
+1. Command Palette → "pane: deploy search"
+2. Type "function" to search across all files
+3. Browse the results
+4. Try searching for "README"
+
+💡 PRO TIP: Use "*" and "?" as wildcards in search patterns.
+
+✅ LESSON 5 COMPLETE!
+You can now find and replace like a pro!
+
+===============================================================================
+=                      Lesson 6: Code Intelligence                           =
+===============================================================================
+
+🎯 OBJECTIVES:
+- Navigate to definitions
+- Find references
+- Use symbol search
+- Understand hover information
+
+📚 FUNDAMENTALS:
+Zed's language server integration provides intelligent code navigation.
+
+🏃 EXERCISE 6.1: Symbol Navigation
+Practice with this JavaScript:
+
+    class Calculator {
+        constructor() {
+            this.result = 0;
+        }
+        
+        add(value) {
+            this.result += value;
+            return this;
+        }
+        
+        multiply(value) {
+            this.result *= value;
+            return this;
+        }
+    }
+    
+    const calc = new Calculator();
+
+1. Click on "Calculator" in the class declaration
+2. Command Palette → "editor: go to definition"
+3. Click on "add" method call
+4. Command Palette → "editor: go to definition"
+
+_______________________________________________________________________________
+[Practice with the code above]
+
+
+
+_______________________________________________________________________________
+
+🏃 EXERCISE 6.2: Symbol Search
+1. Command Palette → "project symbols: toggle"
+2. Type "calc" to find symbols
+3. Try typing "add" or "multiply"
+4. Navigate to different symbols
+
+🏃 EXERCISE 6.3: Outline Panel
+1. Command Palette → "outline panel: toggle focus"
+2. Explore the file structure
+3. Click on different functions/classes
+4. Notice how it shows the code structure
+
+💡 PRO TIP: Hover over variables and functions to see type information
+and documentation.
+
+✅ LESSON 6 COMPLETE!
+Code navigation is now second nature!
+
+===============================================================================
+=                         Lesson 7: Git Integration                          =
+===============================================================================
+
+🎯 OBJECTIVES:
+- View git status in Zed
+- Stage and commit changes
+- Navigate git history
+
+📚 FUNDAMENTALS:
+Zed has built-in Git integration that makes version control seamless.
+
+🏃 EXERCISE 7.1: Git Panel
+1. Command Palette → "git panel: toggle focus"
+2. Make a small edit to this file (add a comment)
+3. Notice the changes appear in the Git panel
+4. Try staging the change
+
+🏃 EXERCISE 7.2: Git Status
+1. Use the git panel (already opened from previous exercise)
+2. View the current repository status
+3. Notice modified files are highlighted in the panel
+
+🏃 EXERCISE 7.3: Commit (Optional - Don't actually commit)
+1. Command Palette → "git: commit"
+2. See the commit interface
+3. Press ESC to cancel (don't actually commit)
+
+💡 PRO TIP: Modified files show a colored dot in the file tree.
+- Orange: Modified
+- Green: Added
+- Red: Deleted
+
+✅ LESSON 7 COMPLETE!
+Git integration mastered!
+
+===============================================================================
+=                       Lesson 8: Productivity Features                      =
+===============================================================================
+
+🎯 OBJECTIVES:
+- Use the integrated terminal
+- Manage tasks and projects
+- Understand workspace features
+
+📚 FUNDAMENTALS:
+Zed includes productivity features that keep you in the flow.
+
+🏃 EXERCISE 8.1: Terminal
+1. Command Palette → "terminal panel: toggle"
+2. Try running: `echo "Hello from Zed terminal"`
+3. Try running: `ls` (or `dir` on Windows)
+4. Command Palette → "terminal: new" or use the + button in terminal panel
+5. Switch between terminal tabs
+
+_______________________________________________________________________________
+[Terminal output will appear below the editor]
+
+
+
+_______________________________________________________________________________
+
+🏃 EXERCISE 8.2: File Tree
+1. Command Palette → "project panel: toggle focus"
+2. Expand folders in the file tree
+3. Right-click on files for context menu
+4. Try creating a new file (if allowed in this project)
+
+🏃 EXERCISE 8.3: Tasks (if available)
+1. Command Palette → "task: spawn" 
+2. Explore available tasks for this project
+3. Notice how Zed detects common project tasks
+
+💡 PRO TIP: You can drag and drop files from your system into Zed to open them.
+
+✅ LESSON 8 COMPLETE!
+Productivity features unlocked!
+
+===============================================================================
+=                          Lesson 9: Customization                           =
+===============================================================================
+
+🎯 OBJECTIVES:
+- Change themes and appearance
+- Modify settings
+- Understand key bindings
+
+📚 FUNDAMENTALS:
+Zed is highly customizable to match your preferences and workflow.
+
+🏃 EXERCISE 9.1: Themes
+1. Command Palette → "theme selector: toggle"
+2. Try different themes with arrow keys
+3. Notice the live preview
+4. Pick one you like or return to default
+
+🏃 EXERCISE 9.2: Settings
+1. Command Palette → "zed: open settings"
+2. Browse the settings file
+3. Notice the JSON structure
+4. Don't make changes unless you want to keep them
+
+🏃 EXERCISE 9.3: Command Palette Exploration
+Try typing these in the Command Palette to discover features:
+- "font" - font size settings
+- "format" - code formatting
+- "split" - split panes
+- "zen" - distraction-free mode
+
+_______________________________________________________________________________
+[Note down interesting commands you discover]
+
+
+
+_______________________________________________________________________________
+
+💡 PRO TIP: The settings file is just JSON. You can customize almost every
+aspect of Zed by editing this file.
+
+✅ LESSON 9 COMPLETE!
+Customization capabilities discovered!
+
+===============================================================================
+=                          Final Challenge!                                   =
+===============================================================================
+
+🎯 FINAL CHALLENGE:
+Put your new skills to the test! Complete this coding task using only
+Zed features you've learned:
+
+TASK: Create a simple shopping list manager
+
+1. Create a new section below with this structure:
+   ```
+   SHOPPING LIST MANAGER
+   ====================
+   
+   Items to buy:
+   - milk
+   - bread
+   - eggs
+   - apples
+   
+   Completed items:
+   (none yet)
+   ```
+
+2. Use multi-cursor to add checkboxes [ ] before each item
+3. Mark some items as completed [x] 
+4. Use find and replace to move completed items to the bottom section
+5. Add three new items using line insertion commands
+6. Use text transformation to make the title lowercase then back to uppercase
+
+Go ahead and complete this challenge in the space below:
+
+_______________________________________________________________________________
+[Complete the shopping list challenge here]
+
+
+
+
+_______________________________________________________________________________
+
+===============================================================================
+=                         Congratulations!                                   =
+===============================================================================
+
+🎉 YOU'VE COMPLETED ZEDTUTOR!
+
+You've successfully learned the essential Zed features:
+
+✅ Command Palette mastery
+✅ Efficient text navigation
+✅ Multi-cursor editing
+✅ Find and replace operations
+✅ Code intelligence features  
+✅ Git integration
+✅ Productivity tools
+✅ Customization options
+
+📚 WHAT'S NEXT?
+
+Now that you know the fundamentals, explore these advanced features:
+- AI-powered code completion and chat
+- Collaborative editing with multiple users
+- Language-specific features for your favorite languages
+- Extensions and plugins
+- Advanced Git workflows
+- Remote development capabilities
+
+🚀 KEEP LEARNING:
+- Join the Zed community forums
+- Read the official documentation
+- Experiment with different workflows
+- Share tips with other developers
+
+Thank you for completing Zedtutor! You're now ready to be productive in Zed.
+
+Happy coding! 🎯
+
+===============================================================================
+=                              Notes Section                                  =
+===============================================================================
+
+Use this space for your personal notes about Zed:
+
+_______________________________________________________________________________
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+_______________________________________________________________________________
+
+                              END OF TUTORIAL
